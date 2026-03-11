@@ -1,0 +1,31 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#000000"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<TextView
+    android:id="@+id/aiReply"
+    android:text="NKU AI READY"
+    android:textColor="#00FFAA"
+    android:textSize="18sp"
+    android:layout_margin="16dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"/>
+
+<EditText
+    android:id="@+id/userInput"
+    android:hint="Ask NKU AI..."
+    android:textColor="#FFFFFF"
+    android:layout_margin="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>
+
+<Button
+    android:id="@+id/sendButton"
+    android:text="Send"
+    android:layout_width="120dp"
+    android:layout_height="wrap_content"/>
+
+</LinearLayout>
